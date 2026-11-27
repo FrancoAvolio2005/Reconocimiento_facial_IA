@@ -1,0 +1,10 @@
+# Instalar con: pip install -r requirements.txt
+# y despues (por separado, evita compilar dlib):  pip install face_recognition --no-deps
+numpy
+opencv-python
+scikit-learn
+Pillow
+click
+setuptools<81
+dlib-bin
+face_recognition_models
